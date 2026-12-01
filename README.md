@@ -60,7 +60,8 @@ I take on freelance work in:
 | Site | What it is |
 |------|------------|
 | [Grupo Permaque](https://permaque-site.vercel.app) | Company website for a CNC machining and industrial mechanics shop: services, catalog, quote requests and a staff area |
-| [Yokai](https://yokai-seven.vercel.app) | Management dashboard for a GTA RP organization: inventory, production, sales and cash, with weekly goals and an audit log |
+| [Yokai](https://yokai-v2.vercel.app) | Management dashboard for a GTA RP organization, rebuilt from scratch: farming, inventory, production, sales and cash, with weekly goals and an audit log |
+| [Treino em Casa](https://hometraining-omega.vercel.app) | Offline-first workout app: an animated figure shows each exercise with the working muscle lit up, and AI recognizes gym equipment from a photo or video |
 | [Phobia Store](https://phobiastore.vercel.app) | Store for FiveM content: clothing, liveries, graphics presets and scripts, with Discord login and ticket-based orders |
 | [SquadSwipe](https://squadswipe.vercel.app) | Swipe-based app for finding people to play with: profiles, chat between matches and a tournament arena |
 | [Synconomy](https://synconomy.vercel.app) | Day-by-day budgeting that warns you before your balance goes negative |
