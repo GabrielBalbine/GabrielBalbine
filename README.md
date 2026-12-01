@@ -70,6 +70,14 @@ More on the [portfolio](https://gabriel-balbine.vercel.app).
 
 ---
 
+## 🎮 Desktop App — Baalbs Gaming Boost
+
+Windows gaming optimizer that adapts its tweaks to the detected hardware and saves the original value before every change. Everything can be undone, one by one or with a single "Restore all", and it never touches Defender, Windows Update or anti-cheats. Updates are only accepted over HTTPS, with SHA-256 and signature checks.
+
+🛠️ C# · .NET 8 · WPF · Win32 &nbsp;·&nbsp; ⬇️ **[Download the latest release](https://github.com/GabrielBalbine/BaalbsGamingBoost-downloads/releases/latest)**
+
+---
+
 ## 🧠 Data Science / AI / ML
 
 Where I'm going deeper every day:
